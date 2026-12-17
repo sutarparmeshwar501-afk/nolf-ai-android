@@ -24,7 +24,7 @@ jobs:
         uses: actions/setup-java@v5
         with:
           distribution: temurin
-          java-version: '21'
+          java-version: '17'
 
       - name: Install Android SDK packages
         run: |
@@ -35,7 +35,7 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v6
         with:
-          gradle-version: '9.9.2'
+          gradle-version: '8.13'
 
       - name: Build APK
         run: gradle --no-daemon assembleDebug
